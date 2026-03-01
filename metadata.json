@@ -1,0 +1,5 @@
+{
+  "name": "CineLog",
+  "description": "A social film tracking and discovery platform inspired by Letterboxd, powered by Gemini.",
+  "requestFramePermissions": []
+}
